@@ -17,6 +17,8 @@ Static analysis of the **Picta** Android client for video, live radio and offlin
 
 The application ID is `cu.picta.android`, while the launcher and application classes use `cu.picta.beta`. [PictaApp](src/cu/picta/beta/PictaApp.java) initializes its generated component before registering activity lifecycle callbacks. The manifest separates radio playback and foreground downloads into two services.
 
+See the [security analysis](docs/security.md) for Android permissions, configuration and review limits.
+
 ## Target metadata
 
 | Field | Value |
