@@ -1,0 +1,24 @@
+{
+  "_meta": {
+    "package": "cu.picta.android",
+    "apk_version": "2.2.5-beta",
+    "version_code": 50016,
+    "sha256": "bc3bfa651c239e70a4d05a530c9146e9c03a6d11c1a9c1d8fe761f3bbac82348"
+  },
+  "classes": {
+    "cu.picta.beta.data.local.model.UserInteractionEntity": {
+      "clean": "cu.picta.beta.data.local.model.UserInteractionEntity",
+      "role": "Visit and playback state",
+      "confidence": "high",
+      "fields": {
+        "a": "id",
+        "b": "publicacionId",
+        "c": "userName",
+        "d": "hasVisited",
+        "e": "hasPlayed",
+        "f": "lastVisitTimestamp",
+        "g": "lastPlayTimestamp"
+      }
+    }
+  }
+}
