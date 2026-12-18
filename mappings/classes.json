@@ -701,6 +701,57 @@
       "role": "Gson API model",
       "confidence": "high",
       "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.ApiResponse": {
+      "clean": "cu.picta.beta.data.remote.model.ApiResponse",
+      "role": "Generic paginated Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.ActivatePerfilRequest": {
+      "clean": "cu.picta.beta.data.remote.model.ActivatePerfilRequest",
+      "role": "Gson API request model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.Detalles": {
+      "clean": "cu.picta.beta.data.remote.model.Detalles",
+      "role": "Gson API error model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.Canal": {
+      "clean": "cu.picta.beta.data.remote.model.Canal",
+      "role": "Gson API model with computed getters",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.auth.EditUserRequest": {
+      "clean": "cu.picta.beta.data.remote.model.auth.EditUserRequest",
+      "role": "Gson API request model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.local.model.webSocket.PaymentData": {
+      "clean": "cu.picta.beta.data.local.model.webSocket.PaymentData",
+      "role": "WebSocket payload model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.local.model.webSocket.WebSocketPaymentMessage": {
+      "clean": "cu.picta.beta.data.local.model.webSocket.WebSocketPaymentMessage",
+      "role": "WebSocket payload model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.local.model.DownloadEntity": {
+      "clean": "cu.picta.beta.data.local.model.DownloadEntity",
+      "role": "Room download entity",
+      "confidence": "high",
+      "fields": {},
+      "methods": {
+        "a": "copy"
+      }
     }
   }
 }
