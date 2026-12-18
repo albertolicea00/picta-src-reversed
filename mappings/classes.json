@@ -6,6 +6,22 @@
     "sha256": "bc3bfa651c239e70a4d05a530c9146e9c03a6d11c1a9c1d8fe761f3bbac82348"
   },
   "classes": {
+    "cu.picta.beta.data.local.model.HistoryEntity": {
+      "clean": "cu.picta.beta.data.local.model.HistoryEntity",
+      "role": "Local data model",
+      "confidence": "high",
+      "fields": {
+        "a": "id",
+        "b": "userId",
+        "c": "videoId",
+        "d": "timestamp",
+        "e": "videoTitle",
+        "f": "videoThumbnail",
+        "g": "videoDuration",
+        "h": "videoUrl",
+        "i": "playbackPosition"
+      }
+    },
     "cu.picta.beta.data.local.model.UserInteractionEntity": {
       "clean": "cu.picta.beta.data.local.model.UserInteractionEntity",
       "role": "Visit and playback state",
@@ -19,6 +35,672 @@
         "f": "lastVisitTimestamp",
         "g": "lastPlayTimestamp"
       }
+    },
+    "cu.picta.beta.data.local.model.webSocket.NotificationData": {
+      "clean": "cu.picta.beta.data.local.model.webSocket.NotificationData",
+      "role": "WebSocket payload model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.local.model.webSocket.WebSocketMessage": {
+      "clean": "cu.picta.beta.data.local.model.webSocket.WebSocketMessage",
+      "role": "WebSocket payload model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.ActivatePerfilResponse": {
+      "clean": "cu.picta.beta.data.remote.model.ActivatePerfilResponse",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.ActiveOnDevice": {
+      "clean": "cu.picta.beta.data.remote.model.ActiveOnDevice",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.BeneficiosInfo": {
+      "clean": "cu.picta.beta.data.remote.model.BeneficiosInfo",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.CanalListReproduccion": {
+      "clean": "cu.picta.beta.data.remote.model.CanalListReproduccion",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.CanalPlan": {
+      "clean": "cu.picta.beta.data.remote.model.CanalPlan",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.CanalPubComment": {
+      "clean": "cu.picta.beta.data.remote.model.CanalPubComment",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.CanalPublicacion": {
+      "clean": "cu.picta.beta.data.remote.model.CanalPublicacion",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.Capitulo": {
+      "clean": "cu.picta.beta.data.remote.model.Capitulo",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.Categoria": {
+      "clean": "cu.picta.beta.data.remote.model.Categoria",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.Comentario": {
+      "clean": "cu.picta.beta.data.remote.model.Comentario",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.CreatePerfilRequest": {
+      "clean": "cu.picta.beta.data.remote.model.CreatePerfilRequest",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.Descarga": {
+      "clean": "cu.picta.beta.data.remote.model.Descarga",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.DescargasCount": {
+      "clean": "cu.picta.beta.data.remote.model.DescargasCount",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.Detalle": {
+      "clean": "cu.picta.beta.data.remote.model.Detalle",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.Downloads": {
+      "clean": "cu.picta.beta.data.remote.model.Downloads",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.FiltroSeccion": {
+      "clean": "cu.picta.beta.data.remote.model.FiltroSeccion",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.Genero": {
+      "clean": "cu.picta.beta.data.remote.model.Genero",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.IceStatsDto": {
+      "clean": "cu.picta.beta.data.remote.model.IceStatsDto",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.IcecastSourceDto": {
+      "clean": "cu.picta.beta.data.remote.model.IcecastSourceDto",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.IcecastStatusDto": {
+      "clean": "cu.picta.beta.data.remote.model.IcecastStatusDto",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.Ids": {
+      "clean": "cu.picta.beta.data.remote.model.Ids",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.IsMember": {
+      "clean": "cu.picta.beta.data.remote.model.IsMember",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.IssueInteraction": {
+      "clean": "cu.picta.beta.data.remote.model.IssueInteraction",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.IssueReport": {
+      "clean": "cu.picta.beta.data.remote.model.IssueReport",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.IssueReportResponse": {
+      "clean": "cu.picta.beta.data.remote.model.IssueReportResponse",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.ListPublicacion": {
+      "clean": "cu.picta.beta.data.remote.model.ListPublicacion",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.ListaReproduccion": {
+      "clean": "cu.picta.beta.data.remote.model.ListaReproduccion",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.ListaReproduccionCanal": {
+      "clean": "cu.picta.beta.data.remote.model.ListaReproduccionCanal",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.ListaReproduccionPublicacion": {
+      "clean": "cu.picta.beta.data.remote.model.ListaReproduccionPublicacion",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.ListaReproduccionUser": {
+      "clean": "cu.picta.beta.data.remote.model.ListaReproduccionUser",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.Live": {
+      "clean": "cu.picta.beta.data.remote.model.Live",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.PaymentsMethodsResponse": {
+      "clean": "cu.picta.beta.data.remote.model.PaymentsMethodsResponse",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.Pelicula": {
+      "clean": "cu.picta.beta.data.remote.model.Pelicula",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.PerfilItem": {
+      "clean": "cu.picta.beta.data.remote.model.PerfilItem",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.PerfilPreferenciasDto": {
+      "clean": "cu.picta.beta.data.remote.model.PerfilPreferenciasDto",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.PlanVideo": {
+      "clean": "cu.picta.beta.data.remote.model.PlanVideo",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.Precios": {
+      "clean": "cu.picta.beta.data.remote.model.Precios",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.PubComment": {
+      "clean": "cu.picta.beta.data.remote.model.PubComment",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.PubDownload": {
+      "clean": "cu.picta.beta.data.remote.model.PubDownload",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.Publicacion": {
+      "clean": "cu.picta.beta.data.remote.model.Publicacion",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.PublicacionRecomended": {
+      "clean": "cu.picta.beta.data.remote.model.PublicacionRecomended",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.RepartoItem": {
+      "clean": "cu.picta.beta.data.remote.model.RepartoItem",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.ReportPubItem": {
+      "clean": "cu.picta.beta.data.remote.model.ReportPubItem",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.ReportPubResponse": {
+      "clean": "cu.picta.beta.data.remote.model.ReportPubResponse",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.ReproduccionResponse": {
+      "clean": "cu.picta.beta.data.remote.model.ReproduccionResponse",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.Seccion": {
+      "clean": "cu.picta.beta.data.remote.model.Seccion",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.SendCommentResponse": {
+      "clean": "cu.picta.beta.data.remote.model.SendCommentResponse",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.Serie": {
+      "clean": "cu.picta.beta.data.remote.model.Serie",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.SerieRecomended": {
+      "clean": "cu.picta.beta.data.remote.model.SerieRecomended",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.SubscriptionPlan": {
+      "clean": "cu.picta.beta.data.remote.model.SubscriptionPlan",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.SuscriptionCanal": {
+      "clean": "cu.picta.beta.data.remote.model.SuscriptionCanal",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.Temporada": {
+      "clean": "cu.picta.beta.data.remote.model.Temporada",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.Tipologia": {
+      "clean": "cu.picta.beta.data.remote.model.Tipologia",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.UserCanalPublicacion": {
+      "clean": "cu.picta.beta.data.remote.model.UserCanalPublicacion",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.UserComent": {
+      "clean": "cu.picta.beta.data.remote.model.UserComent",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.UserDownload": {
+      "clean": "cu.picta.beta.data.remote.model.UserDownload",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.UserEditResponse": {
+      "clean": "cu.picta.beta.data.remote.model.UserEditResponse",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.UserIssueReport": {
+      "clean": "cu.picta.beta.data.remote.model.UserIssueReport",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.UserPublicacion": {
+      "clean": "cu.picta.beta.data.remote.model.UserPublicacion",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.VisitaResponse": {
+      "clean": "cu.picta.beta.data.remote.model.VisitaResponse",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.auth.AuthResponse": {
+      "clean": "cu.picta.beta.data.remote.model.auth.AuthResponse",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.auth.Code": {
+      "clean": "cu.picta.beta.data.remote.model.auth.Code",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.auth.RegisterResponse": {
+      "clean": "cu.picta.beta.data.remote.model.auth.RegisterResponse",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.auth.SubscriptionPlan": {
+      "clean": "cu.picta.beta.data.remote.model.auth.SubscriptionPlan",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.auth.UserBeneficios": {
+      "clean": "cu.picta.beta.data.remote.model.auth.UserBeneficios",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.auth.UserResponse": {
+      "clean": "cu.picta.beta.data.remote.model.auth.UserResponse",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.notification.Api": {
+      "clean": "cu.picta.beta.data.remote.model.notification.Api",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.notification.Canal": {
+      "clean": "cu.picta.beta.data.remote.model.notification.Canal",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.notification.ComentarioNoti": {
+      "clean": "cu.picta.beta.data.remote.model.notification.ComentarioNoti",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.notification.Notification": {
+      "clean": "cu.picta.beta.data.remote.model.notification.Notification",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.notification.Publicacion": {
+      "clean": "cu.picta.beta.data.remote.model.notification.Publicacion",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.notification.PublicacionNoti": {
+      "clean": "cu.picta.beta.data.remote.model.notification.PublicacionNoti",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.notification.Receptor": {
+      "clean": "cu.picta.beta.data.remote.model.notification.Receptor",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.notification.SeeNotificationResponse": {
+      "clean": "cu.picta.beta.data.remote.model.notification.SeeNotificationResponse",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.notification.Solicitud": {
+      "clean": "cu.picta.beta.data.remote.model.notification.Solicitud",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.notification.UsuarioNoti": {
+      "clean": "cu.picta.beta.data.remote.model.notification.UsuarioNoti",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.plans.Beneficios": {
+      "clean": "cu.picta.beta.data.remote.model.plans.Beneficios",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.plans.Pay": {
+      "clean": "cu.picta.beta.data.remote.model.plans.Pay",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.plans.PayEzResponse": {
+      "clean": "cu.picta.beta.data.remote.model.plans.PayEzResponse",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.plans.PayLpResponse": {
+      "clean": "cu.picta.beta.data.remote.model.plans.PayLpResponse",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.plans.PayRequest": {
+      "clean": "cu.picta.beta.data.remote.model.plans.PayRequest",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.plans.PayTrResponse": {
+      "clean": "cu.picta.beta.data.remote.model.plans.PayTrResponse",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.plans.PaymentItem": {
+      "clean": "cu.picta.beta.data.remote.model.plans.PaymentItem",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.plans.PaymentItemPub": {
+      "clean": "cu.picta.beta.data.remote.model.plans.PaymentItemPub",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.plans.PlansHistory": {
+      "clean": "cu.picta.beta.data.remote.model.plans.PlansHistory",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.plans.PlansMembresia": {
+      "clean": "cu.picta.beta.data.remote.model.plans.PlansMembresia",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.plans.Qr": {
+      "clean": "cu.picta.beta.data.remote.model.plans.Qr",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.plans.Seller": {
+      "clean": "cu.picta.beta.data.remote.model.plans.Seller",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.plans.User": {
+      "clean": "cu.picta.beta.data.remote.model.plans.User",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.pubRecomended.Categoria": {
+      "clean": "cu.picta.beta.data.remote.model.pubRecomended.Categoria",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.pubRecomended.Live": {
+      "clean": "cu.picta.beta.data.remote.model.pubRecomended.Live",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.pubRecomended.PublicacionRecomendadaItem": {
+      "clean": "cu.picta.beta.data.remote.model.pubRecomended.PublicacionRecomendadaItem",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.pubRecomended.Tipologia": {
+      "clean": "cu.picta.beta.data.remote.model.pubRecomended.Tipologia",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.suscripcion.CanalSuscripcion": {
+      "clean": "cu.picta.beta.data.remote.model.suscripcion.CanalSuscripcion",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.suscripcion.Suscripcion": {
+      "clean": "cu.picta.beta.data.remote.model.suscripcion.Suscripcion",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.suscripcion.SuscripcionDelete": {
+      "clean": "cu.picta.beta.data.remote.model.suscripcion.SuscripcionDelete",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.suscripcion.SuscripcionResponse": {
+      "clean": "cu.picta.beta.data.remote.model.suscripcion.SuscripcionResponse",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.suscripcion.UsuarioSuscripcion": {
+      "clean": "cu.picta.beta.data.remote.model.suscripcion.UsuarioSuscripcion",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.tv.Canal": {
+      "clean": "cu.picta.beta.data.remote.model.tv.Canal",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.tv.Programa": {
+      "clean": "cu.picta.beta.data.remote.model.tv.Programa",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.tv.Programacion": {
+      "clean": "cu.picta.beta.data.remote.model.tv.Programacion",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.tv.TvApiResponse": {
+      "clean": "cu.picta.beta.data.remote.model.tv.TvApiResponse",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.update.App": {
+      "clean": "cu.picta.beta.data.remote.model.update.App",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.update.Category": {
+      "clean": "cu.picta.beta.data.remote.model.update.Category",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.update.UpdateRequest": {
+      "clean": "cu.picta.beta.data.remote.model.update.UpdateRequest",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.update.UpdateResponseItem": {
+      "clean": "cu.picta.beta.data.remote.model.update.UpdateResponseItem",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.voto.Voto": {
+      "clean": "cu.picta.beta.data.remote.model.voto.Voto",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.voto.VotoDelete": {
+      "clean": "cu.picta.beta.data.remote.model.voto.VotoDelete",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
+    },
+    "cu.picta.beta.data.remote.model.voto.VotoResponse": {
+      "clean": "cu.picta.beta.data.remote.model.voto.VotoResponse",
+      "role": "Gson API model",
+      "confidence": "high",
+      "fields": {}
     }
   }
 }
