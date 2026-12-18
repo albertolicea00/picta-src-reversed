@@ -1,8 +1,8 @@
 # Unmapped source review
 
-This file covers the 20 Java files in src/ that have no clean reconstruction in app/src/main/java/ for Picta 2.2.5-beta (`bc3bfa651c239e70a4d05a530c9146e9c03a6d11c1a9c1d8fe761f3bbac82348`). `make stats` still reports these files as `unlinked`. Classifying a file here does not link it.
+This file covers the 16 Java files in src/ that have no clean reconstruction in app/src/main/java/ for Picta 2.2.5-beta (`bc3bfa651c239e70a4d05a530c9146e9c03a6d11c1a9c1d8fe761f3bbac82348`). `make stats` still reports these files as `unlinked`. Classifying a file here does not link it.
 
-Each file falls into one of three groups. Generated files come from a compiler or annotation processor and have no source to rebuild. Support classes are synthetic classes that kotlinc emits for a call site, so we model them at that call site. Deferred files could be reconstructed, but only after their obfuscated dependencies are identified. Notes marked "inferred" are not confirmed from smali.
+Each file falls into one of three groups. Generated files come from a compiler or annotation processor and have no source to rebuild. Support classes are synthetic classes that kotlinc emits for a call site, so we model them at that call site. Deferred files could be reconstructed, but only after their obfuscated dependencies are identified. HistoryDao, UserInteractionDao, AppDatabase and AdsObject were deferred earlier and are now reconstructed and linked. Notes marked "inferred" are not confirmed from smali.
 
 ## Generated
 
@@ -31,17 +31,13 @@ The outer classes `PreferenceSerializer` and `SearchHistoryManager` are not in s
 
 | Source | Blocking dependency |
 | --- | --- |
-| `cu/picta/beta/MainActivity` | 82 `defpackage` imports. It extends `sd2`, which is inferred to be the Hilt `Hilt_MainActivity` base merged by R8. Most of the class is Compose lambdas over obfuscated runtime types. |
-| `cu/picta/beta/PictaApp` | Extends `Application` and implements `s82`, which is inferred to be Hilt `GeneratedComponentManager`. The `zn` field (inferred: `ApplicationComponentManager`) and `a()` are Hilt-generated `Hilt_PictaApp` code merged into the class. `onCreate` registers `uf4`, an unidentified `ActivityLifecycleCallbacks`. |
-| `cu/picta/beta/WebViewActivity` | Extends `on0`, inferred to be `ComponentActivity`. Its body is `setContent` (`pn0.a`) with a Compose lambda (`yn0`/`w80`/`s40.j`), and every one of those types is obfuscated. |
-| `cu/picta/beta/domain/BootReceiver` | Logic is readable, but it calls `q04.a` and `q04.c`. In smali these methods read `user_code` from `notification_service_prefs` and start `NotificationForegroundService` with `ACTION_START`/`EXTRA_USER_CODE`, which is inferred to be its Kotlin companion. Reconstruct after NotificationForegroundService. |
-| `cu/picta/beta/domain/NotificationForegroundService` | Extends `td2`, inferred to be a Hilt service base. It has 20 obfuscated imports, including coroutine scope and WebSocket client. |
-| `cu/picta/beta/service/DownloadForegroundService` | Extends `qd2`, inferred to be a Hilt service base. It has 31 obfuscated imports. |
-| `cu/picta/beta/service/RadioService` | `MediaSessionService` with 53 obfuscated imports. It implements `vi4`, inferred to be the Media3 `Player.Listener`. |
-| `cu/picta/beta/presentation/model/AdsObject` | Kotlin `object` with an OkHttp request, a Gson instance `fb2` and a lazy delegate `xz2`. Nested model `a` has obfuscated getters (`a()`…`h()`). Reconstruct after mapping `fb2`/`xz2`. |
-| `cu/picta/beta/data/local/dao/HistoryDao` | Method names are obfuscated (`a`…`i`). R8 narrowed the continuation parameters to concrete classes (`wd2`, `m90`, `s16`, `kt`, `im4`). Default method `b` is a compiled coroutine state machine. The impl `yd2` holds the SQL needed to name the methods. |
-| `cu/picta/beta/data/local/dao/UserInteractionDao` | Methods `a`…`d` are obfuscated and use narrowed continuations (`s16`, `rp6`). The impl `ip6` holds the SQL. This is tracked in TODO.md under "Map UserInteractionDao operations". |
-| `cu/picta/beta/data/local/database/AppDatabase` | The class itself is trivial: it extends `s85`, which is `RoomDatabase` (smali has `access$getConnectionManager$p`, `mDatabase`, `mCallbacks`). It cannot compile until HistoryDao and UserInteractionDao exist. |
+| `cu/picta/beta/MainActivity` | 82 `defpackage` imports. It extends `sd2`, which is inferred to be the Hilt `Hilt_MainActivity` base merged by R8. Most of the class is Compose lambdas over obfuscated runtime types. Not trivially resolvable: left deferred. |
+| `cu/picta/beta/PictaApp` | Extends `Application` and implements `s82`, which is inferred to be Hilt `GeneratedComponentManager`. The `zn` field (inferred: `ApplicationComponentManager`) and `a()` are Hilt-generated `Hilt_PictaApp` code merged into the class. `onCreate` registers `uf4`, an unidentified `ActivityLifecycleCallbacks`. `q04` and NotificationForegroundService read the static `n` as a started-activity count. Left deferred. |
+| `cu/picta/beta/WebViewActivity` | Extends `on0`, inferred to be `ComponentActivity`. Its body is `setContent` (`pn0.a`) with a Compose lambda (`yn0`/`w80`/`s40.j`), and every one of those types is obfuscated. Left deferred. |
+| `cu/picta/beta/domain/BootReceiver` | Logic is readable, but it calls `q04.a` and `q04.c`. In smali these methods read `user_code` from `notification_service_prefs` and start `NotificationForegroundService` with `ACTION_START`/`EXTRA_USER_CODE`, which is inferred to be its Kotlin companion. Reconstruct after NotificationForegroundService, because the clean receiver needs the companion's methods. |
+| `cu/picta/beta/domain/NotificationForegroundService` | Extends `td2`, inferred to be a Hilt service base. It has 20 obfuscated imports, including coroutine scope and WebSocket client (`d14`). `onCreate` and the reconnection monitor launch the suspend lambdas `s04` and `mj1#18`, which have no faithful plain-Java form. It also reads `PictaApp.n`, the started-activity count. Deferred with PictaApp. |
+| `cu/picta/beta/service/DownloadForegroundService` | Extends `qd2`, inferred to be a Hilt service base. It has 31 obfuscated imports. Its core logic is coroutine state machines (`updateNotifications`, `getDownloadName`, state and logout collectors). `updateNotifications` is traced in [architecture](architecture.md#download-notifications), but it is not reconstructed. |
+| `cu/picta/beta/service/RadioService` | `MediaSessionService` with 53 obfuscated imports. It implements `vi4`, inferred to be the Media3 `Player.Listener`. Its player calls go through `hv1`, which is inferred to be `ExoPlayerImpl` (`b` prepare, `V` setPlayWhenReady, `R` setVolume, `h0` isPlaying). The session is `ak3` and the load control is `q81`. The lifecycle is traced in [architecture](architecture.md#radio-playback-lifecycle). The class is not reconstructed because the media session, notification provider and load-control builders are still obfuscated. |
 
 ## Type identifications used in reconstructions
 
@@ -55,3 +51,11 @@ The outer classes `PreferenceSerializer` and `SearchHistoryManager` are not in s
 | `xi0.J0` | `filterNotNull` | Copies only non-null elements into a new `ArrayList` |
 | `yp1.k` | `kotlin.collections.EmptyList` | Implements `List`, `RandomAccess` and `Serializable` |
 | `@dj5` | Gson `@SerializedName` | Applied with JSON key strings to model fields |
+| `yd2` | `HistoryDao_Impl` | `implements HistoryDao`, `<init>(Ls85;)V`, SQL on `history` |
+| `ip6` | `UserInteractionDao_Impl` | `implements UserInteractionDao`, `<init>(Ls85;)V`, SQL on `user_interaction` |
+| `yg1` | Room insert adapter | `n` selects the `INSERT OR …` SQL for `downloads`, `history` or `user_interaction` |
+| `fb2` | `com.google.gson.Gson` (embedded 2.13.1) | Error strings `GSON (2.13.1)`. `e(String, Type)` delegates through `TypeToken.get` (fromJson) |
+| `xz2` | `kotlin.Lazy` | Single method `getValue()` |
+| `d26` | `kotlin.SynchronizedLazyImpl` | `implements xz2, Serializable`. `toString` returns `Lazy value not initialized yet.` |
+| `a34` | `OkHttpClient.Builder` | Copied field by field to and from `OkHttpClient`. `a`…`d` set the call, connect, read and write timeouts, inferred from field order |
+| `q04` | `NotificationForegroundService.Companion` | Static `Companion` field in the service. Reads and writes `user_code` and `service_enabled` and starts the service |
