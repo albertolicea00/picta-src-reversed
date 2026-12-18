@@ -794,6 +794,26 @@
       "confidence": "high",
       "fields": {},
       "notes": "s85 = androidx.room.RoomDatabase."
+    },
+    "cu.picta.beta.presentation.model.AdsObject": {
+      "clean": "cu.picta.beta.presentation.model.AdsObject",
+      "role": "Promoted items loader (ads.json with bundled fallback)",
+      "confidence": "high",
+      "fields": {},
+      "notes": "fb2 = Gson (embedded 2.13.1; e = fromJson(String, Type)); xz2 = kotlin.Lazy; d26 = SynchronizedLazyImpl; y62 = Function0; u5#2 = lazy initializer; a34 = OkHttpClient.Builder (a/b/c/d = call/connect/read/write timeout, inferred from OkHttpClient field order); k05 = RealCall (g = execute); Response.A = isSuccessful; ResponseBody.f = string; dj5 = SerializedName. AdsObject$listType$1 replaced by an inline TypeToken. Nested data class a -> ADSItem (toString prefix ADSItem().",
+      "nested": {
+        "a": "ADSItem"
+      },
+      "methods": {
+        "a.a": "desciption",
+        "a.b": "id",
+        "a.c": "linkTitle",
+        "a.d": "m3u8",
+        "a.e": "slugUrl",
+        "a.f": "title",
+        "a.g": "type",
+        "a.h": "url"
+      }
     }
   }
 }
