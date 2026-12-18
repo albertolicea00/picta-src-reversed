@@ -752,6 +752,12 @@
       "methods": {
         "a": "copy"
       }
+    },
+    "cu.picta.beta.data.local.dao.DownloadDao": {
+      "clean": "cu.picta.beta.data.local.dao.DownloadDao",
+      "role": "Room DAO for downloads (impl: ah1)",
+      "confidence": "high",
+      "fields": {}
     }
   }
 }
