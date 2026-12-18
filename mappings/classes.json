@@ -758,6 +758,42 @@
       "role": "Room DAO for downloads (impl: ah1)",
       "confidence": "high",
       "fields": {}
+    },
+    "cu.picta.beta.data.local.dao.HistoryDao": {
+      "clean": "cu.picta.beta.data.local.dao.HistoryDao",
+      "role": "Room DAO for history (impl: yd2)",
+      "confidence": "medium",
+      "fields": {},
+      "methods": {
+        "a": "updatePlaybackPosition",
+        "b": "updatePlaybackPositionIfExists",
+        "c": "insert",
+        "d": "deleteByUserAndVideo",
+        "f": "getHistoryForUser",
+        "h": "countByUserAndVideo",
+        "i": "getPlaybackPosition"
+      },
+      "notes": "Method names inferred from SQL in yd2 lambdas (wg1, a0#24, vg1#1-3, wl0#5). e = compiled default body of b; g = synthetic $default bridge for b (timestamp = System.currentTimeMillis()). xd2 = transaction lambda for b; wd2/m90/s16/kt/im4 = caller continuations narrowed by R8."
+    },
+    "cu.picta.beta.data.local.dao.UserInteractionDao": {
+      "clean": "cu.picta.beta.data.local.dao.UserInteractionDao",
+      "role": "Room DAO for user_interaction (impl: ip6)",
+      "confidence": "medium",
+      "fields": {},
+      "methods": {
+        "a": "insert",
+        "b": "getInteraction",
+        "c": "markVisited",
+        "d": "markPlayed"
+      },
+      "notes": "Method names inferred from SQL in ip6 lambdas (gl4#26, u03#4, tg1#4, tg1#5). yg1 = Room insert adapter (n=1 history, n=2 user_interaction)."
+    },
+    "cu.picta.beta.data.local.database.AppDatabase": {
+      "clean": "cu.picta.beta.data.local.database.AppDatabase",
+      "role": "Room database",
+      "confidence": "high",
+      "fields": {},
+      "notes": "s85 = androidx.room.RoomDatabase."
     }
   }
 }
